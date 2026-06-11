@@ -1,4 +1,4 @@
-# Práctica de Laboratorio 3: Ejercicios de lógica con estructuras lineales: pilas y colas
+# Ejercicios de lógica con estructuras lineales: pilas y colas
 
 **Estudiante:** Andrea Sagbay  
 **Asignatura:** Estructura de Datos 
